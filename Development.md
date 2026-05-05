@@ -1,4 +1,4 @@
-## Golang
+# Golang
 
 Ensure you have installed `go` in your system.
 
@@ -11,7 +11,7 @@ go test -cover ./...
 go test -race ./...
 ```
 
-## Github workflow
+# Github workflow
 
 To run the github workflows locally:
 
