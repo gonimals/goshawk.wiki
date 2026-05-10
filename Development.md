@@ -29,7 +29,7 @@ goreleaser release --snapshot --skip=publish --clean
 To deploy `act` and `goreleaser` in an Arch Linux system:
 
 ```bash
-run0 pacman -S act goreleaser podman
+run0 pacman -S act goreleaser podman upx
 systemctl --user enable --now podman.socket
 act # The medium size image is enough
 ```
