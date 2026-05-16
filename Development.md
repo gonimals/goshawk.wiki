@@ -23,7 +23,7 @@ act push -W .github/workflows/ci.yml --container-architecture linux/amd64 \
 To check what the `goreleaser` tool is generating locally:
 
 ```bash
-goreleaser release --snapshot --skip=publish --clean
+AUR_KEY="" goreleaser release --snapshot --skip=publish --clean
 ```
 
 To deploy `act` and `goreleaser` in an Arch Linux system:
