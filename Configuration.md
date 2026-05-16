@@ -1,8 +1,18 @@
+# Initial configuration
+
 After installation, the default configuration file is placed at `/etc/goshawk.yml`, owned by `root` and with permissions `0600` to prevent users from modifying it or reading API keys.
 
 The default network port is `47495/tcp`. If you are using `firewalld`, you can use this command to open it: `sudo firewall-cmd --add-port=47495/tcp --permanent && sudo firewall-cmd --reload`
 
-After starting the service, you can check the logs of the systemd service with: `journalctl -fu goshawk`.
+After starting the service, you can check the logs of the systemd service with: `sudo journalctl -fu goshawk`.
+
+To modify the command line of the systemd unit, run the command `sudo systemctl edit goshawk`. In the editor, type the following configuration:
+
+```
+[Service]
+ExecStart=
+ExecStart=/usr/bin/goshawk -config /etc/goshawk.yml -v -hash yourconfigfilehash
+```
 
 The file [example_config.yaml](https://github.com/gonimals/goshawk/blob/main/example_config.yaml) file contains an explanation about every parameter to be configured.
 
