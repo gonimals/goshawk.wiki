@@ -4,7 +4,7 @@ To have a working installation, you need the binary file and the configuration f
 
 - `/usr/bin/goshawk` - the binary file is meant to be run as root, as some verification scripts will need those permissions.
 - `/etc/goshawk.yml` - the configuration file is owned by root and has permissions 0600, so other users should not read API keys.
-- `/etc/systemd/system/goshawk.service` - the service file is configured by default without the verification hash. Ensure you set the hash once the configuration is adapted to the server.
+- `/usr/lib/systemd/system/goshawk.service` - the service file is configured by default without the verification hash.
 
 # Installation methods
 
