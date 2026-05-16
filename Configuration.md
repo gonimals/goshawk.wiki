@@ -1,5 +1,9 @@
 After installation, the default configuration file is placed at `/etc/goshawk.yml`, owned by `root` and with permissions `0600` to prevent users from modifying it or reading API keys.
 
+The default network port is `47495/tcp`. If you are using `firewalld`, you can use this command to open it: `sudo firewall-cmd --add-port=47495/tcp --permanent && sudo firewall-cmd --reload`
+
+After starting the service, you can check the logs of the systemd service with: `journalctl -fu goshawk`.
+
 The file [example_config.yaml](https://github.com/gonimals/goshawk/blob/main/example_config.yaml) file contains an explanation about every parameter to be configured.
 
 # Notifications
@@ -16,3 +20,11 @@ This system is free and very simple.
 2. Talk to your new bot and, just after that, navigate to `https://api.telegram.org/bot<YOUR_BOT_TOKEN>/getUpdates` to copy your chat id.
 3. Configure the `notification_url` in goshawk to `https://api.telegram.org/bot<YOUR_BOT_TOKEN>/sendMessage`
 4. Configure your `template_body` to `"{ \"chat_id\": 120963222, \"text\": \"{{ .ServiceName }} is {{ if .IsActive }}active{{ else }}inactive{{ end }}\" }"`
+
+# Monitoring
+
+## Webs
+
+### Wordpress
+
+You can monitor the `/health` endpoint after installing this Wordpress plugin: https://wordpress.org/plugins/health-endpoint/
