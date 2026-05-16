@@ -33,3 +33,13 @@ run0 pacman -S act goreleaser podman upx
 systemctl --user enable --now podman.socket
 act # The medium size image is enough
 ```
+
+# Pre-commit
+
+To maintain code quality, many pre-commit hooks must run before commiting changes.
+
+Install pre-commit in your machine: `pacman -S pre-commit`.
+
+After cloning the repo, install the pre-commit hooks: `pre-commit install`.
+
+To check every hook without commiting, you can run `pre-commit run --all-files`.
