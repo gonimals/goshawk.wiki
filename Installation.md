@@ -21,6 +21,14 @@ sudo dnf install goshawk
 
 This will add a gpgchecked repository and will let you ensure that, if you have automatic updates configured, your installation will be up to date.
 
+## Arch Linux
+
+The package is automatically published to the AUR with the package name [goshawk-bin](https://aur.archlinux.org/packages/goshawk-bin). You can use an AUR helper to install it even more easily:
+
+```bash
+yay -S goshawk-bin
+```
+
 ## Custom installer
 
 For other linux distributions, you can run the installer:
